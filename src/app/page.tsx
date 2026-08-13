@@ -1,0 +1,4 @@
+import Link from "next/link";
+import { ProductCatalog } from "@/components/products/ProductCatalog";
+
+export default function HomePage() { return <main><section className="hero"><div className="hero-copy"><span className="eyebrow">TECNOLOGÍA SIN LÍMITES</span><h1>Potencia tu <span>setup.</span></h1><p>Componentes, periféricos y hardware seleccionado para llevar tus ideas al siguiente nivel.</p><div className="hero-actions"><Link href="#catalogo" className="hero-button">Ver catálogo <span>↓</span></Link><span className="hero-note">Envíos a toda Guatemala · Compra segura</span></div></div><div className="hero-art"><div className="orb orb-one" /><div className="orb orb-two" /><div className="hero-chip"><span>01</span><strong>Performance<br />starts here.</strong></div><div className="hero-lines" /></div></section><ProductCatalog /></main>; }

@@ -1,0 +1,1 @@
+export function Footer() { return <footer className="site-footer"><div><strong>Byte<span className="brand-accent">Market</span></strong><span> Hardware que impulsa tus ideas.</span></div><span>© 2026 ByteMarket · Guatemala</span></footer>; }
